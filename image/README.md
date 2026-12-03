@@ -12,13 +12,15 @@ The background models clouds as bright patches with soft edges and internal text
 b = p \ast \left(c \cdot s \cdot \left(1 + \tfrac{1}{2}(u - \tau)\right)\right), \qquad s = \frac{1}{1 + e^{-(u - \tau)/\kappa}}
 ```
 
-The cloud field $u$ is Gaussian noise $n$ with a power-law spectrum, normalized to zero mean and unit variance:
+The cloud field $u$ is white Gaussian noise $n$ filtered to a power-law spectrum, normalized
+to zero mean and unit variance:
 
 ```math
 u = \mathcal{F}^{-1}\left[\, |f|^{-\beta/2} \, \mathcal{F}[n] \,\right]
 ```
 
-with spectral exponent $\beta$ (larger $\beta$: smoother clouds), contrast $c$, edge softness $\kappa$ and threshold $\tau$, chosen as a quantile of $u$ so that a given fraction of the image is covered by clouds. The field is generated at twice the image size and cropped, so the background is not periodic. Parameters: $\beta = 3.7$, $c = 50\,\sigma$, cloud cover $0.5$, $\kappa = 0.15$.
+with spatial frequency $f$ and spectral exponent $\beta$ (larger $\beta$: smoother clouds).
+Here $c$ is the contrast, $\kappa$ the edge softness and $\tau$ the threshold, chosen as a quantile of $u$ so that a given fraction of the image is covered by clouds. The field is generated at twice the image size and cropped, so the background is not periodic. Parameters: $\beta = 3.7$, $c = 50\,\sigma$, cloud cover $0.5$, $\kappa = 0.15$.
 
 <img src="../figures/simulated_image.png" width="350">
 
