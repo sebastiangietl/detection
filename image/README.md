@@ -16,11 +16,11 @@ The cloud field $u$ is obtained by multiplying the Fourier transform of white Ga
 by $|f|^{-\beta/2}$ and transforming back,
 
 ```math
-u \propto \mathcal{F}^{-1}\left[\, |f|^{-\beta/2} \, \mathcal{F}[n] \,\right],
+u = \mathcal{F}^{-1}\left[\, |f|^{-\beta/2} \, \mathcal{F}[n] \,\right],
 ```
 
-normalized to zero mean and unit variance, with spatial frequency $f$ and spectral exponent
-$\beta$ (larger $\beta$: smoother clouds). Here $c$ is the contrast, $\kappa$ the edge softness and $\tau$ the threshold, chosen as a quantile of $u$ so that a given fraction of the image is covered by clouds. The field is generated at twice the image size and cropped, so the background is not periodic. Parameters: $\beta = 3.7$, $c = 50\,\sigma$, cloud cover $0.5$, $\kappa = 0.15$.
+and then normalized to zero mean and unit variance, with spatial frequency $f$ and spectral
+exponent $\beta$ (larger $\beta$: smoother clouds). Here $c$ is the contrast, $\kappa$ the edge softness and $\tau$ the threshold, chosen as a quantile of $u$ so that a given fraction of the image is covered by clouds. The field is generated at twice the image size and cropped, so the background is not periodic. Parameters: $\beta = 3.7$, $c = 50\,\sigma$, cloud cover $0.5$, $\kappa = 0.15$.
 
 <img src="../figures/simulated_image.png" width="350">
 
