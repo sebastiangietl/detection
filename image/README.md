@@ -12,8 +12,8 @@ The background models clouds as bright patches with soft edges and internal text
 b = p \ast \left(c \cdot s \cdot \left(1 + \tfrac{1}{2}(u - \tau)\right)\right), \qquad s = \frac{1}{1 + e^{-(u - \tau)/\kappa}}
 ```
 
-The cloud field $u$ is white Gaussian noise $n$ filtered to a power-law spectrum, normalized
-to zero mean and unit variance:
+The cloud field $u$ is obtained by multiplying the Fourier transform of white Gaussian noise $n$
+by $|f|^{-\beta/2}$ and transforming back, normalized to zero mean and unit variance:
 
 ```math
 u = \mathcal{F}^{-1}\left[\, |f|^{-\beta/2} \, \mathcal{F}[n] \,\right]
