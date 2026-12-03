@@ -40,9 +40,7 @@ Detection with the cloud background $b$ from the model above, compared to the ca
 **Prewhitening + matched filter.** The clouds are strongly correlated, so the matched filter is applied after whitening with the clutter spectrum:
 
 ```math
-y(\theta) = \frac{p_\theta^{\top} \hat{C}^{-1} z}{\sqrt{p^{\top} \hat{C}^{-1} p}},
-\qquad \text{computed for all } \theta \text{ at once as} \quad
-\mathcal{F}^{-1}\!\left[\frac{Z \, P^*}{\hat{S}}\right] \Big/ \sqrt{\textstyle\sum_f |P|^2/\hat S},
+y=\mathcal{F}^{-1}\left[\frac{Z \cdot P^*}{\hat{S}}\right]=p^{\top} \hat{C}^{-1} z
 ```
 
 The spectrum $\hat S$ of $b + w$ is estimated from the image itself (periodogram, smoothed over neighboring frequencies), so no prior knowledge of the clouds is used.
