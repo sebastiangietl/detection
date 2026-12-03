@@ -9,7 +9,7 @@ Point target with Gaussian PSF $p$ at unknown position $\theta$, amplitude $a$, 
 The background models clouds as bright patches with soft edges and internal texture, blurred by the same PSF as the target:
 
 ```math
-b = p \ast \left(c \cdot s \cdot \left(1 + \tfrac{1}{2}(u - \tau)\right)\right), \qquad s(u) = \frac{1}{1 + e^{-(u - \tau)/\kappa}}
+b = p \ast \left(c \cdot s \cdot \left(1 + \tfrac{1}{2}(u - \tau)\right)\right), \qquad s = \frac{1}{1 + e^{-(u - \tau)/\kappa}}
 ```
 
 The cloud field $u$ is Gaussian noise $n$ with a power-law spectrum, normalized to zero mean and unit variance:
