@@ -47,7 +47,7 @@ where $Z = \mathcal{F}[z]$ and $P = \mathcal{F}[p]$ are the Fourier transforms o
 
 **CA-CFAR.** After whitening the remaining noise level still varies across the image (higher at cloud edges than in clear sky). Mean and standard deviation are therefore estimated locally on a square ring around each pixel (guard 3 px, outer half width 17 px), and $t = (y - \hat m)/\hat s$ is compared to the threshold. Because $\hat m$ and $\hat s$ are estimates, the threshold is taken from a Student-t distribution with the effective number of independent ring samples, computed from the correlation of $y$. For unknown position, the false-alarm probability per pixel is set to $P_{FA}/K$, with $K$ the number of positions, so that the probability of a false alarm anywhere in the image stays at most $P_{FA}$.
 
-**Result.** The clouds cost about 18 dB at $P_D = 0.5$ (known position: 8 dB → 26 dB, unknown position: 14 dB → 33 dB). This is close to the theoretical loss of the optimal filter with the true clutter spectrum (about 19 dB for this cloud model), so estimating $\hat S$ from a single image costs only about 1 dB. The false-alarm rate is kept for known position (0.009), but exceeds the target for unknown position (0.026).
+**Result.** The clouds cost about 18 dB at $P_D = 0.5$ (known position: 8 dB → 26 dB, unknown position: 14 dB → 33 dB). This is close to the theoretical loss of the optimal linear filter with the true clutter spectrum (about 19 dB for this cloud model), so estimating $\hat S$ from a single image costs only about 1 dB. The false-alarm rate is kept for known position (0.009), but exceeds the target for unknown position (0.026).
 
 ## Run
 
