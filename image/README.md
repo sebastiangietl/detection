@@ -43,7 +43,7 @@ Detection with the cloud background $b$ from the model above, compared to the ca
 \mathcal{F}^{-1}\left[\frac{Z \cdot P^*}{\hat{S}}\right](\theta)=p(\theta)^{\top} \hat{C}^{-1} z
 ```
 
-The spectrum $\hat S$ of $b + w$ is estimated from the image itself (periodogram, smoothed over neighboring frequencies), so no prior knowledge of the clouds is used.
+where $Z = \mathcal{F}[z]$ and $P = \mathcal{F}[p]$ are the Fourier transforms of the image and of the PSF centered at the origin. The spectrum $\hat S$ of $b + w$ is estimated from the image itself (periodogram, smoothed over neighboring frequencies), so no prior knowledge of the clouds is used.
 
 **CA-CFAR.** After whitening the remaining noise level still varies across the image (higher at cloud edges than in clear sky). Mean and standard deviation are therefore estimated locally on a square ring around each pixel (guard 3 px, outer half width 17 px), and $t = (y - \hat m)/\hat s$ is compared to the threshold. Because $\hat m$ and $\hat s$ are estimates, the threshold is taken from a Student-t distribution with the effective number of independent ring samples, computed from the correlation of $y$. For unknown position, the false-alarm probability per pixel is set to $P_{FA}/K$, with $K$ the number of positions, so that the probability of a false alarm anywhere in the image stays at most $P_{FA}$.
 
