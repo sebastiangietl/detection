@@ -2,7 +2,7 @@
 
 ## Model
 
-$$z = a \cdot p(\theta) + b + w$$
+$$z = a \cdot p_{\theta} + b + w$$
 
 Point target with Gaussian PSF $p$ at unknown position $\theta$, amplitude $a$, structured background $b$, white Gaussian noise $w \sim \mathcal{N}(0, \sigma^2 I)$. Unknown noise level and target motion are added step by step.
 
@@ -40,7 +40,7 @@ Detection with the cloud background $b$ from the model above, compared to the ca
 **Prewhitening + matched filter.** The clouds are strongly correlated, so the matched filter is applied after whitening with the clutter spectrum:
 
 ```math
-y:=\mathcal{F}^{-1}\left[\frac{Z \cdot P^*}{\hat{S}}\right](\theta)=p(\theta)^{\top} \hat{C}^{-1} z
+y:=\mathcal{F}^{-1}\left[\frac{Z \cdot P^*}{\hat{S}}\right](\theta)=p_{\theta}^{\top} \hat{C}^{-1} z
 ```
 
 where $Z = \mathcal{F}[z]$ and $P = \mathcal{F}[p]$ are the Fourier transforms of the image and of the PSF. The power spectral density $\hat S$ of $b + w$ is estimated from the image itself (periodogram, smoothed over neighboring frequencies), so no prior knowledge of the clouds is used.
